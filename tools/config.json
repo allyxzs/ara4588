@@ -1,0 +1,33 @@
+{
+ "n": 4588,
+ "name": "Word Games Guide",
+ "function": "Interactive word games guide with educational guidance, myths and truths and FAQs",
+ "palette": "#219ebc",
+ "layout": "orbit",
+ "port": 45880,
+ "defaults": [
+  26.0,
+  6.5,
+  1.0,
+  8.0
+ ],
+ "result": [
+  19.5,
+  2.44,
+  14.5,
+  25.0
+ ],
+ "inputs": [
+  "Topics to learn (word game sessions)",
+  "Topics already covered",
+  "Topics per week",
+  "Weeks of study"
+ ],
+ "outputs": [
+  "Topics left",
+  "Needed per week",
+  "Projected covered",
+  "Progress so far (%)"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><rect x=\"24\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"#219ebc\" opacity=\".55\"/><rect x=\"62\" y=\"30\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\"/><rect x=\"43\" y=\"68\" width=\"34\" height=\"34\" rx=\"6\" fill=\"none\" stroke=\"#219ebc\" stroke-width=\"6\"/><path d=\"M34 47 h14 M72 47 h14 M53 85 h14\" stroke=\"#219ebc\" stroke-width=\"5\" stroke-linecap=\"round\"/></svg>"
+}
